@@ -1,4 +1,3 @@
-import joblib
 """Stage 4: pipelines and hyperparameter search for the three required models.
 
 Every model is a pipeline: preprocessor -> (optional SMOTE) -> classifier.
@@ -6,6 +5,7 @@ Because the searches run on the pipeline, imputing/scaling/encoding (and SMOTE)
 are refitted inside every CV fold, so nothing leaks from the validation fold.
 """
 import logging
+import joblib
 import numpy as np
 import pandas as pd
 from imblearn.over_sampling import SMOTE
@@ -88,20 +88,11 @@ def tune_model(name, train, feature_set="full", fast=False, light=False):
     if name == "Random Forest":
         n_iter = 2 if fast else (RF_ITER_LIGHT if light else RF_ITER)
         search = RandomizedSearchCV(pipe, grid, n_iter=n_iter, random_state=config.RANDOM_STATE, **common)
-    elif name == "KNN":
-        # KNN train scores mean predicting every training row against the whole train set
-        # for each of the 16 combos x 5 folds. That is what made this step crawl, so skip it.
-        # evaluation.py still reads mean_train_score, so we fill that column with NaN below.
-        common["return_train_score"] = False
-        search = GridSearchCV(pipe, grid, **common)
     else:
         search = GridSearchCV(pipe, grid, **common)
 
     log.info("tuning %s on %d rows (%s)...", name, len(X), feature_set)
     search.fit(X, y)
-    if name == "KNN":
-        n = len(search.cv_results_["mean_test_score"])
-        search.cv_results_["mean_train_score"] = np.full(n, np.nan)
     log.info("%s [%s]: best cv %s=%.4f  %s", name, feature_set, config.SCORING,
              search.best_score_, search.best_params_)
     return search
