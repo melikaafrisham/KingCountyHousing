@@ -1,0 +1,4 @@
+model,cv_mean_macro_f1,cv_std
+Decision Tree,0.7213,0.0039
+KNN,0.7452,0.0109
+Random Forest,0.7714,0.0078

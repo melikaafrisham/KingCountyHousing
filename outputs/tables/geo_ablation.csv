@@ -1,0 +1,4 @@
+model,full_macro_f1,no_geo_macro_f1,drop,no_geo_cv_macro_f1
+Decision Tree,0.7237,0.5607,0.163,0.5535
+KNN,0.749,0.579,0.17,0.5685
+Random Forest,0.777,0.6111,0.1659,0.5982

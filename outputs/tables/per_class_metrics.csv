@@ -1,0 +1,13 @@
+model,class,precision,recall,f1,support
+Decision Tree,Low,0.8103,0.7863,0.7981,1081
+Decision Tree,Lower-Mid,0.6242,0.6236,0.6239,1092
+Decision Tree,Upper-Mid,0.6215,0.6995,0.6582,1075
+Decision Tree,High,0.8571,0.7758,0.8145,1075
+KNN,Low,0.8208,0.839,0.8298,1081
+KNN,Lower-Mid,0.6547,0.6667,0.6606,1092
+KNN,Upper-Mid,0.6608,0.6688,0.6648,1075
+KNN,High,0.8644,0.8186,0.8409,1075
+Random Forest,Low,0.8616,0.8178,0.8391,1081
+Random Forest,Lower-Mid,0.6821,0.7134,0.6974,1092
+Random Forest,Upper-Mid,0.6931,0.7228,0.7077,1075
+Random Forest,High,0.881,0.8474,0.8639,1075

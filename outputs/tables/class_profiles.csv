@@ -1,0 +1,5 @@
+,sqft_living,sqft_lot,bedrooms,bathrooms,grade,condition,view,house_age,sqft_living15,waterfront_share,renovated_share
+Low,1430.0,7800.0,3.0,1.75,7.0,3.0,0.0,48.0,1520.0,0.0,0.024
+Lower-Mid,1730.0,7259.0,3.0,2.0,7.0,3.0,0.0,39.0,1710.0,0.002,0.03
+Upper-Mid,2010.0,7172.0,3.0,2.25,8.0,3.0,0.0,38.0,1920.0,0.004,0.035
+High,2880.0,8580.0,4.0,2.5,9.0,3.0,0.0,34.0,2575.0,0.026,0.079

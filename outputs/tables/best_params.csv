@@ -1,0 +1,13 @@
+model,parameter,selected,cv_macro_f1
+Decision Tree,criterion,gini,0.7213
+Decision Tree,max_depth,10,0.7213
+Decision Tree,min_samples_leaf,1,0.7213
+Decision Tree,min_samples_split,2,0.7213
+KNN,n_neighbors,21,0.7452
+KNN,p,1,0.7452
+KNN,weights,distance,0.7452
+Random Forest,n_estimators,100,0.7714
+Random Forest,min_samples_split,10,0.7714
+Random Forest,min_samples_leaf,1,0.7714
+Random Forest,max_features,0.5,0.7714
+Random Forest,max_depth,20,0.7714

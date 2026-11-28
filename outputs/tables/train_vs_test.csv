@@ -1,0 +1,4 @@
+model,train_macro_f1,cv_train_fold_macro_f1,cv_val_macro_f1,test_macro_f1,train_minus_test,train_acc,test_acc
+Decision Tree,0.821,0.8272,0.7213,0.7237,0.0973,0.8195,0.721
+KNN,0.9971,,0.7452,0.749,0.2481,0.9971,0.7481
+Random Forest,0.951,0.9532,0.7714,0.777,0.174,0.9509,0.7752

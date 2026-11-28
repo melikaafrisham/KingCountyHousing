@@ -1,0 +1,22 @@
+,pandas_dtype,role,n_unique,n_missing
+id,str,identifier,21436,0
+date,datetime64[us],date,372,0
+price,float64,numeric (target source),4028,0
+bedrooms,int64,numeric,13,0
+bathrooms,float64,numeric,30,0
+sqft_living,int64,numeric,1038,0
+sqft_lot,int64,numeric,9782,0
+floors,float64,numeric,6,0
+waterfront,int64,binary,2,0
+view,int64,ordinal (0-4),5,0
+condition,int64,ordinal (1-5),5,0
+grade,int64,ordinal (1-13),12,0
+sqft_above,int64,numeric,946,0
+sqft_basement,int64,numeric,306,0
+yr_built,int64,numeric (year),116,0
+yr_renovated,int64,"numeric (year, 0 = never)",70,0
+zipcode,str,categorical (nominal),70,0
+lat,float64,numeric (coordinate),5034,0
+long,float64,numeric (coordinate),752,0
+sqft_living15,int64,numeric,777,0
+sqft_lot15,int64,numeric,8689,0

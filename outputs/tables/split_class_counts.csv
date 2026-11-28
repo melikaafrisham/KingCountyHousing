@@ -1,0 +1,9 @@
+split,class,count,share
+train,Low,4323,0.25
+train,Lower-Mid,4368,0.2526
+train,Upper-Mid,4301,0.2488
+train,High,4298,0.2486
+test,Low,1081,0.2501
+test,Lower-Mid,1092,0.2526
+test,Upper-Mid,1075,0.2487
+test,High,1075,0.2487

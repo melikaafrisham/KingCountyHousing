@@ -1,0 +1,8 @@
+step,rows_before,rows_after,detail
+missing values check,21613,21613,0 missing cells
+exact duplicate rows,21613,21613,0 removed
+repeated ids,21613,21613,"177 repeat sales kept (different sale, not a duplicate)"
+bedroom typo fix,21613,21613,1 row(s) corrected
+zero bed/bath rows,21613,21613,"16 kept, flagged only"
+price outliers (IQR rule),21613,21613,1146 high-price rows kept (valid sales)
+derived features,21613,21613,"house_age, was_renovated"

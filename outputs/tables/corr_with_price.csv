@@ -1,0 +1,17 @@
+,corr_with_price
+sqft_living,0.702
+grade,0.667
+sqft_above,0.606
+sqft_living15,0.585
+bathrooms,0.525
+view,0.397
+sqft_basement,0.324
+bedrooms,0.315
+lat,0.307
+waterfront,0.266
+floors,0.257
+sqft_lot,0.09
+sqft_lot15,0.082
+condition,0.036
+long,0.022
+house_age,-0.054

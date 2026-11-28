@@ -1,0 +1,13 @@
+model,method,parameter,values
+Decision Tree,GridSearchCV,criterion,"['gini', 'entropy']"
+Decision Tree,GridSearchCV,max_depth,"[5, 8, 10, 15, 20, None]"
+Decision Tree,GridSearchCV,min_samples_split,"[2, 10, 30]"
+Decision Tree,GridSearchCV,min_samples_leaf,"[1, 5, 10]"
+KNN,GridSearchCV,n_neighbors,"[5, 11, 21, 31]"
+KNN,GridSearchCV,weights,"['uniform', 'distance']"
+KNN,GridSearchCV,p,"[1, 2]"
+Random Forest,RandomizedSearchCV,n_estimators,"[100, 200]"
+Random Forest,RandomizedSearchCV,max_depth,"[10, 20, None]"
+Random Forest,RandomizedSearchCV,min_samples_split,"[2, 5, 10]"
+Random Forest,RandomizedSearchCV,min_samples_leaf,"[1, 2, 4]"
+Random Forest,RandomizedSearchCV,max_features,"['sqrt', 0.3, 0.5]"
